@@ -35,7 +35,8 @@ public class Customer extends Person
 
     @Override
     public String  toString() {
-        return super.toString() + " customerNumber=" + customerNumber +
-                ", mailingList=" + mailingList;
+        return super.toString() + "Customer Number = " + '\'' + customerNumber + '\'' +
+                ", Mailing List = " + mailingList;
     }
 }
+

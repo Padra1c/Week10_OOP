@@ -4,14 +4,52 @@ package ie.atu;
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
 
-    public static void main(String[] args)
-    {
-        Person firstperson =  new Person();
+    public static void main(String[] args) {
+        Person firstperson = new Person();
         firstperson.setName("Padraic");
         firstperson.setAddress("Lettermore");
         firstperson.setPhoneNumber("123456");
-
         System.out.println(firstperson.toString());
+
         Customer customer = new Customer();
+        Customer myCustomer = new Customer("Padraic O Loughlin", "Lettermore", "123456", 12, true);
+        System.out.println(myCustomer.toString());
+
+        Customer part1Customer = new Customer(
+                "Alice Smith",
+                "1 High Street",
+                "0851234567",
+                1001,
+                true
+        );
+
+        System.out.println(part1Customer);
+
+        Customer part2Customer = new Customer();
+        part2Customer.setName("Bob Jones");
+        part2Customer.setAddress("2 Low Street");
+        part2Customer.setPhoneNumber("0867654321");
+        part2Customer.setCustomerNumber(1002);
+        part2Customer.setMailingList(false);
+
+        System.out.println(part2Customer);
+
+        PreferredCustomer pc = new PreferredCustomer();
+        pc.setName("Charlie Customer");
+        pc.setAddress("3 Middle Road");
+        pc.setPhoneNumber("0871112222");
+        pc.setCustomerNumber(2001);
+        pc.setMailingList(true);
+
+        System.out.println("\nBefore loyalty points: ");
+        System.out.println(pc);
+
+        pc.addLoyaltyPoints(1900);
+        System.out.println("\nAfter Loyalty Points: ");
+        System.out.println(pc);
+
+        pc.addLoyaltyPoints(800);
+        System.out.println("\nAfter Loyalty Points: ");
+        System.out.println(pc);
     }
 }
